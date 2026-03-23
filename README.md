@@ -75,10 +75,3 @@ Developed with ⚡ and 🎧 by <strong>[Vincius Bertunho]</strong>
 
 
 -----
-
-### Por que esse README é "foda"?
-
-1.  **Badges:** No topo, elas mostram imediatamente que você domina as ferramentas certas (React, Vite, CSS Modules).
-2.  **Hierarquia Visual:** O uso de blockquotes (`>`) e tabelas torna a leitura rápida para recrutadores.
-3.  **Matemática no Código:** Colocar a fórmula do somatório ($$) dá um ar mais sênior ao projeto, mostrando que você entende a lógica matemática por trás do `reduce`.
-4.  **Terminologia Gamer:** Usei termos como "Inicie o motor", "Gamer Setup" e "Mobile
